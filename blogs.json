@@ -1,0 +1,124 @@
+{
+  "blogs": [
+    {
+      "id": "blog_cox",
+      "title": "Best Things to Do in Cox's Bazar",
+      "location": "Cox's Bazar",
+      "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+      "images": [
+        "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+        "https://images.unsplash.com/photo-1473116763249-2faaef81ccda",
+        "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429",
+        "https://images.unsplash.com/photo-1493558103817-58b2924bce98",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+      ],
+      "video": "https://www.youtube.com/embed/YOUR_VIDEO_ID",
+      "intro": "Cox's Bazar is the longest natural sea beach in the world and one of the most visited tourist destinations in Bangladesh. It offers a perfect mix of relaxation, scenic beauty, and nearby attractions that make it ideal for all kinds of travelers.",
+      "sections": [
+        {
+          "title": "1. Walk Along the Sea Beach",
+          "description": "Cox’s Bazar sea beach stretches over 120 km, making it the longest uninterrupted sandy beach in the world. Tourists can enjoy long walks along the shore, feel the soft sand under their feet, and listen to the calming sound of waves. The sunset here is especially magical, creating a golden reflection on the sea.",
+          "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e"
+        },
+        {
+          "title": "2. Explore Inani Beach",
+          "description": "Located about 25 km from the main beach, Inani Beach is known for its clean environment and coral stones. It is less crowded, making it perfect for a quiet and scenic experience.",
+          "image": "https://images.unsplash.com/photo-1473116763249-2faaef81ccda"
+        },
+        {
+          "title": "3. Visit Himchori Hills",
+          "description": "Himchori offers a panoramic view of the sea and hills. The journey itself is scenic and enjoyable for tourists.",
+          "image": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429"
+        }
+      ],
+      "tips": [
+        "Best time to visit is November to February",
+        "Avoid weekends for less crowd",
+        "Book hotels in advance",
+        "Try local seafood"
+      ],
+      "author": "Mahadi Hasan",
+      "date": "2026-04-10"
+    },
+
+    {
+      "id": "blog_sajek",
+      "title": "Best Things to Do in Sajek Valley",
+      "location": "Sajek",
+      "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+      "images": [
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470",
+        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e",
+        "https://images.unsplash.com/photo-1500534623283-312aade485b7",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e"
+      ],
+      "video": "https://www.youtube.com/embed/YOUR_VIDEO_ID",
+      "intro": "Sajek Valley is one of the most scenic destinations in Bangladesh, famous for clouds and hills.",
+      "sections": [
+        {
+          "title": "1. Watch Sunrise",
+          "description": "Watching sunrise above clouds in Sajek is a magical experience.",
+          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+        },
+        {
+          "title": "2. Visit Konglak Hill",
+          "description": "Konglak Hill offers a panoramic view of hills and valleys.",
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+        },
+        {
+          "title": "3. Enjoy Sunset",
+          "description": "Sunset in Sajek creates a dramatic and peaceful landscape.",
+          "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+        }
+      ],
+      "tips": [
+        "Start early",
+        "Carry warm clothes",
+        "Book resorts in advance"
+      ],
+      "author": "Mahadi Hasan",
+      "date": "2026-04-10"
+    },
+
+    {
+      "id": "blog_sreemangal",
+      "title": "Best Things to Do in Sreemangal",
+      "location": "Sreemangal",
+      "coverImage": "https://images.unsplash.com/photo-1500534623283-312aade485b7",
+      "images": [
+        "https://images.unsplash.com/photo-1500534623283-312aade485b7",
+        "https://images.unsplash.com/photo-1441974231531-c6227db76b6e",
+        "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+        "https://images.unsplash.com/photo-1470770841072-f978cf4d019e",
+        "https://images.unsplash.com/photo-1501785888041-af3ef285b470"
+      ],
+      "video": "https://www.youtube.com/embed/YOUR_VIDEO_ID",
+      "intro": "Sreemangal is known as the tea capital of Bangladesh, filled with greenery and peaceful environment.",
+      "sections": [
+        {
+          "title": "1. Explore Tea Gardens",
+          "description": "Walking through tea gardens gives a calm and refreshing experience.",
+          "image": "https://images.unsplash.com/photo-1500534623283-312aade485b7"
+        },
+        {
+          "title": "2. Visit Lawachara Forest",
+          "description": "A tropical rainforest perfect for nature lovers.",
+          "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+        },
+        {
+          "title": "3. Try 7-Layer Tea",
+          "description": "A unique tea experience famous in Sreemangal.",
+          "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee"
+        }
+      ],
+      "tips": [
+        "Visit in winter",
+        "Wear comfortable shoes",
+        "Go early morning"
+      ],
+      "author": "Mahadi Hasan",
+      "date": "2026-04-10"
+    }
+  ]
+}
